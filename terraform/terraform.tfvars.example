@@ -1,0 +1,12 @@
+# Required variables
+domain_name    = "your-domain.click"
+gcp_project_id = "your-gcp-project-id"
+
+# Docker images (update after running build-and-push.sh)
+aws_container_image = "<AWS_ACCOUNT_ID>.dkr.ecr.ap-northeast-1.amazonaws.com/multicloud:latest"
+gcp_container_image = "asia-northeast2-docker.pkg.dev/<GCP_PROJECT_ID>/multicloud/app:latest"
+
+# Optional overrides
+# project_name = "multicloud"
+# aws_region   = "ap-northeast-1"
+# gcp_region   = "asia-northeast2"
